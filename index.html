@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow - Youtube Video Downloader - Professional Desktop Utility</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top left, #1a1a2e, #16213e, #0f3460);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(58, 123, 213, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(58, 123, 213, 0.5);
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center p-6">
+
+    <main class="max-w-4xl w-full space-y-12 py-12">
+        
+        <header class="text-center space-y-4">
+            <div class="w-24 h-24 mx-auto glass-card flex items-center justify-center floating">
+                <img src="https://yt3.googleusercontent.com/cOEpPhYrtmXYyrEenMuZSKS8oOOXPgGsUCweIbTBMuUwsyYVGhhGeQjzXoPEWiAgEuehg8l4KSE=s160-c-k-c0x00ffffff-no-rj" alt="App Logo" class="w-16 h-16 object-contain" id="appLogo" style="border-radius: 14px;">
+            
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight">
+                Shadow-<span class="hero-gradient">Youtube Video Downloader</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                The ultimate desktop companion for downloading high-quality YouTube thumbnails, music, and videos in seconds.
+            </p>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card p-6 text-center space-y-3">
+                <div class="text-3xl">🖼️</div>
+                <h3 class="font-bold text-xl">Thumbnails</h3>
+                <p class="text-sm text-gray-400">Grab high-resolution covers for any video instantly.</p>
+            </div>
+            <div class="glass-card p-6 text-center space-y-3">
+                <div class="text-3xl">🎵</div>
+                <h3 class="font-bold text-xl">MP3 Music</h3>
+                <p class="text-sm text-gray-400">Extract crystal clear audio for your offline library.</p>
+            </div>
+            <div class="glass-card p-6 text-center space-y-3">
+                <div class="text-3xl">🎥</div>
+                <h3 class="font-bold text-xl">4K Video</h3>
+                <p class="text-sm text-gray-400">Download full videos in various formats and qualities.</p>
+            </div>
+        </section>
+
+        <section class="text-center space-y-8">
+            <div class="inline-block p-[2px] rounded-full bg-gradient-to-r from-cyan-500 to-blue-500">
+                <a href="Shadow.msi" download 
+                   class="download-btn flex items-center gap-3 px-10 py-5 rounded-full text-xl font-bold">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="Store-arrow-down" />
+                        <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    Download for Windows
+                </a>
+            </div>
+            <p class="text-gray-500 text-sm">Version 1.0.0 • shadow.msi • Secure & Fast</p>
+        </section>
+
+        <section class="glass-card overflow-hidden border-blue-500/20 shadow-2xl">
+            <div class="bg-white/5 px-4 py-2 flex gap-2 border-b border-white/10">
+                <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+                <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+            </div>
+            <div class="p-8 bg-black/20 flex items-center justify-center min-h-[200px]">
+                <p class="text-gray-500 italic">Insert a screenshot of your app here...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 py-8 text-gray-600 text-sm">
+        © 2026 MediaMaster Studio. Built for creators.
+    </footer>
+
+    <script>
+        // Adding a simple fade-in effect on load
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 1.5s ease';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
